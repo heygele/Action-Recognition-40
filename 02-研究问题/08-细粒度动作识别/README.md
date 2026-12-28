@@ -10,6 +10,10 @@
 | [18 ProtoGCN](../../papers/18-ProtoGCN/README.md) | CVPR 2025 | 把相似动作的差异落实到关节关系。查单路与多路集成分别用了哪些信息。 | [表 1](https://arxiv.org/pdf/2411.18941#page=6) / [发表页](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Revealing_Key_Details_to_See_Differences_A_Novel_Prototypical_Perspective_CVPR_2025_paper.html) / [PDF](https://arxiv.org/pdf/2411.18941) / [代码](https://github.com/firework8/ProtoGCN) |
 | [30 CPR-Coach](../../papers/30-CPR-Coach/README.md) | CVPR 2024 | 从单项错误学习组合错误。关心的是每一种错误能否被找出来。 | [表 5](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.pdf#page=7) / [发表页](https://openaccess.thecvf.com/content/CVPR2024/html/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.html) / [PDF](https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_CPR-Coach_Recognizing_Composite_Error_Actions_based_on_Single-class_Training_CVPR_2024_paper.pdf) / [代码](https://github.com/Shunli-Wang/CPR-Coach/tree/main/code) |
 
+## 继续读这个方向
+
+[细粒度动作识别专题](../../03-细粒度动作识别/README.md) 另收录 15 篇 2023 至 2026 年顶会主会论文。想看骨架易混类别可直接读 [48 FR Head](../../papers/48-FR-Head/README.md) 和 [50 HiOD](../../papers/50-HiOD/README.md)。
+
 ## 怎么比较更公平？
 
 频率变化、关节关系、动作组合是三种可能的判别线索。CPR-Coach 每段允许多个标签，用 mAP，不能与单标签准确率相减。

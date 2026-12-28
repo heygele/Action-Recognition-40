@@ -47,6 +47,13 @@ def main():
         rows = [row for row in csv.DictReader(stream) if not args.id or row["id"] == args.id.zfill(2)]
     if not rows:
         parser.error("没有这个编号")
+    # 未取得文件校验值时只展示原文地址，不下载未经验证的文件。
+    for row in rows:
+        if not row["sha256"]:
+            print(row["id"], row["model"], "仅提供链接，暂无校验值", row["pdf"])
+    rows = [row for row in rows if row["sha256"]]
+    if not rows:
+        return 1
     ok = 0
     for row in rows:
         try:
